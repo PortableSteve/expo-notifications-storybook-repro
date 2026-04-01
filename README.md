@@ -2,7 +2,7 @@
 
 ```bash
 npm install
-npm run storybook
+npm run storybook-dev
 ```
 
 Errors displayed:
